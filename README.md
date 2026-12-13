@@ -172,7 +172,7 @@ The example date is illustrative. Choose an analysis date appropriate to the dat
 
 ## Reproducing Reports and Presentation Results
 
-Sample outputs are included in [`reports/`](reports/). Each run can save a complete report and separate agent reports for analysts, research, trading, risk, and portfolio decision-making.
+Sample outputs are included in [`Reports_Demo/`](Reports_Demo/). Each run can save a complete report and separate agent reports for analysts, research, trading, risk, and portfolio decision-making.
 
 To reproduce an analysis as closely as possible:
 
